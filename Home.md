@@ -5,11 +5,10 @@ Permettre la connexion à votre VPS sans avoir à entrer un mot de passe à chaq
 
 ## Étapes
 1. ### Générer une clé SSH sur la machine locale
-Exécutez la commande suivante pour générer une nouvelle clé SSH :
+Exécutez la commande suivante pour générer une nouvelle clé SSH : 
 
-bash
-Copier le code
-ssh-keygen -t rsa -b 4096 -C "ton_email@example.com"
+``ssh-keygen -t rsa -b 4096 -C "ton_email@example.com"``
+
 2. Copier la clé publique sur le serveur
 Utilisez ssh-copy-id pour copier la clé publique sur le VPS :
 
